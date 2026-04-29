@@ -1,0 +1,91 @@
+[{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c2f9"
+  },
+  "name": "Mobiles - iOS",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.894Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T14:45:14.894Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c2fa"
+  },
+  "name": "Mobiles - Android",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.896Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T14:45:14.896Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c2fb"
+  },
+  "name": "Computers - PC",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.896Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T14:45:14.896Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c2fc"
+  },
+  "name": "Computers - Notebook",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.896Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T14:45:14.896Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c2fd"
+  },
+  "name": "Cameras - Analog",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.897Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T14:45:14.897Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c2fe"
+  },
+  "name": "Cameras - Digital",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.897Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T14:45:14.897Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c2ff"
+  },
+  "name": "TVs",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.897Z"
+  },
+  "updatedAt": {
+    "$date": "2025-12-11T14:45:14.897Z"
+  }
+}]

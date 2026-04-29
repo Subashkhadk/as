@@ -1,0 +1,76 @@
+SPEAKER A (Andrei)
+
+A1) Frontend - Home, Listing, Details, Links, Auth
+- Open Home page: show offers + top selling sections.
+- Use header search or hero search.
+- Navigate to Products (Listing). Show filters.
+- Open product Details from card.
+- Show header links: Home, Products, Cart, Login/Register.
+- Show Register or Login form validations (required fields).
+
+Mention:
+- Sticky header + floating notice under header.
+- Cart badge updates when adding items.
+
+### If requested to show how backend works by postman, then:
+A2) Postman (matching A1) - Auth + Categories + Product search
+- Run: "Register Admin" (creates admin via ADMIN_EMAIL rule).
+- Run: "Register Customer" (creates normal user, saves userId).
+- Run: "Login" (stores authToken).
+- Run: "Current User" (verify JWT-protected profile).
+- Run: "List Categories" (public list for filters).
+- Run: "List Products (search/filter)" with query params.
+- Run: "Get Product By Id" to mirror details page.
+
+Mention:
+- protect middleware checks JWT, requireAdmin for admin routes.
+- authToken is stored in Postman environment and reused.
+- listProducts supports search, category, topSelling, offer.
+
+A3) Postman (optional admin data prep)
+- Run: "Create Category (admin)" (saves categoryId).
+- Run: "Create Product (admin, multipart)" (saves productId).
+
+Mention:
+- Multer saves image in /uploads, URL stored in DB.
+
+SPEAKER B (Subash)
+
+B1) Frontend - Cart, Checkout, Admin
+- Open Cart page: show items, total, remove action, cart item count badge update.
+- Open Checkout: submit form, see success card and cleared cart.
+- Open Admin dashboard (login as administrator):
+  - Products tab: create/update/delete.
+  - Categories tab: create/update/delete.
+  - Users tab: list/delete, block/unblock.
+- Show responsive behavior by narrowing browser width.
+
+Mention:
+- Admin pages use JWT token and requireAdmin on backend.
+- Validation errors show as floating notices.
+
+### If requested to show how backend works by postman, then:
+B2) Postman (matching B1) - Cart + Checkout + Admin CRUD
+- Run: "Add To Cart" then "Get Cart" to show items and total.
+- Run: "Remove From Cart".
+- Run: "Simulate Checkout" (clears cart, returns orderId + amount).
+- Run: "Update Category (admin)" and "Delete Category (admin)".
+- Run: "Update Product (admin, multipart)" and "Delete Product (admin)".
+- Run: "List Users" and "Delete User" using userId.
+
+Mention:
+- Cart total is computed on server side using populated product price.
+- Checkout clears cart items.
+
+
+
+------------------------------------------------------------
+						extra
+------------------------------------------------------------
+All Postman requests by name:
+- Auth: Register Admin, Register Customer, Login, Current User
+- Categories: List Categories, Create Category (admin), Update Category (admin), Delete Category (admin)
+- Products: Create Product (admin, multipart), List Products (search/filter), Get Product By Id, Update Product (admin, multipart), Delete Product (admin)
+- Cart: Add To Cart, Get Cart, Remove From Cart
+- Checkout: Simulate Checkout
+- Admin: List Users, Delete User, Update User Role, Toggle User Block

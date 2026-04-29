@@ -1,0 +1,32 @@
+How to run the project
+
+1) Configure MongoDB.
+You can import pre-maid product and category json data files from folder \mongodb_exports\
+To use this data, it's probably best to use an empty database.
+
+2) Backend
+- cd backend
+- npm install
+- Check `.env` file in `backend/`. Change something like %your_database_name% to your database name
+  Example:
+  PORT=8000
+  MONGO_URI=mongodb://localhost:27017/%your_database_name%
+  ADMIN_EMAIL=admin@example.com
+  FRONTEND_ORIGIN=http://localhost:5173
+- Start server:
+  npm run dev
+- API runs at http://localhost:8000
+
+3) Frontend
+- cd frontend
+- npm install
+- Start app:
+  npm run dev
+- App runs at http://localhost:5173
+
+4) To create an administrator account:
+- the first user registered will be the administrator by default
+- or if you create a user with the email admin@example.com (ADMIN_EMAIL in backend .env file)
+
+5) To showcase backend part of presentation you can import postman_collection.json into your Postman.
+And just use ready-made queries from there.

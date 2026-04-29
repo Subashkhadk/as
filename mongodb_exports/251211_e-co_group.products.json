@@ -1,0 +1,690 @@
+[{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c301"
+  },
+  "name": "iPhone 15 Pro",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2f9"
+  },
+  "price": 1199,
+  "stock": 25,
+  "rating": 4.8,
+  "topSelling": true,
+  "offer": "10% off",
+  "description": "Flagship iOS phone with A17 chip",
+  "image": "/uploads/1768283041182-iPhone15Pro.jpg.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:44:01.252Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c302"
+  },
+  "name": "iPhone 15",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2f9"
+  },
+  "price": 999,
+  "stock": 40,
+  "rating": 4.6,
+  "topSelling": true,
+  "offer": "Free shipping",
+  "description": "Latest iPhone with great battery life",
+  "image": "/uploads/1768283065449-iPhone15.jpg.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:44:25.458Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c303"
+  },
+  "name": "iPhone SE",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2f9"
+  },
+  "price": 499,
+  "stock": 30,
+  "rating": 4.2,
+  "topSelling": false,
+  "offer": "5% off",
+  "description": "Compact iOS phone with Touch ID",
+  "image": "/uploads/1768283073511-iPhoneSE.jpg.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:44:33.545Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c304"
+  },
+  "name": "Pixel 9 Pro",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fa"
+  },
+  "price": 1099,
+  "stock": 20,
+  "rating": 4.7,
+  "topSelling": true,
+  "offer": "Bundle case",
+  "description": "Android flagship with excellent camera",
+  "image": "/uploads/1768283082432-Pixel9Pro.jpg",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:44:42.441Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c305"
+  },
+  "name": "Samsung Galaxy S24",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fa"
+  },
+  "price": 1049,
+  "stock": 35,
+  "rating": 4.5,
+  "topSelling": true,
+  "offer": "8% off",
+  "description": "Powerful Android with vivid display",
+  "image": "/uploads/1768283089887-SamsungGalaxyS24.jpg.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:44:49.898Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c306"
+  },
+  "name": "Nothing Phone 2",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fa"
+  },
+  "price": 699,
+  "stock": 28,
+  "rating": 4.3,
+  "topSelling": false,
+  "offer": "",
+  "description": "Unique design with clean Android",
+  "image": "/uploads/1768283096924-NothingPhone2.jpg.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:44:56.934Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c307"
+  },
+  "name": "Custom Gaming PC",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fb"
+  },
+  "price": 1799,
+  "stock": 10,
+  "rating": 4.9,
+  "topSelling": true,
+  "offer": "100$ off",
+  "description": "RTX 4080 Super, 32GB RAM, 2TB NVMe",
+  "image": "/uploads/1768283107064-GamingPC.png.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:45:07.072Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c308"
+  },
+  "name": "Office PC Mini",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fb"
+  },
+  "price": 699,
+  "stock": 22,
+  "rating": 4.1,
+  "topSelling": false,
+  "offer": "Free keyboard",
+  "description": "Compact PC for office tasks",
+  "image": "/uploads/1768283165179-MiniPC.jpg",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:46:05.189Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c309"
+  },
+  "name": "Creator PC Studio",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fb"
+  },
+  "price": 1499,
+  "stock": 12,
+  "rating": 4.6,
+  "topSelling": true,
+  "offer": "Color grade ready",
+  "description": "Workstation for video and photo",
+  "image": "/uploads/1768283172462-PCStudio.jpg",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:46:12.476Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c30a"
+  },
+  "name": "MacBook Pro 14",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fc"
+  },
+  "price": 1999,
+  "stock": 18,
+  "rating": 4.9,
+  "topSelling": true,
+  "offer": "Free adapter",
+  "description": "M3 Pro chip with Liquid Retina display",
+  "image": "/uploads/1768283192669-MacBookPro14.png",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:46:32.684Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c30b"
+  },
+  "name": "MacBook Air 13",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fc"
+  },
+  "price": 1099,
+  "stock": 26,
+  "rating": 4.8,
+  "topSelling": true,
+  "offer": "Student deal",
+  "description": "Lightweight notebook with all-day battery",
+  "image": "/uploads/1768283203560-MacBookAir.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:46:43.568Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c30c"
+  },
+  "name": "Dell XPS 15",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fc"
+  },
+  "price": 1699,
+  "stock": 15,
+  "rating": 4.5,
+  "topSelling": false,
+  "offer": "7% off",
+  "description": "Premium Windows ultrabook",
+  "image": "/uploads/1768283211356-DellXPS15.jpg",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:46:51.364Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c30d"
+  },
+  "name": "Lenovo ThinkPad X1",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fc"
+  },
+  "price": 1599,
+  "stock": 14,
+  "rating": 4.4,
+  "topSelling": false,
+  "offer": "Dock bundle",
+  "description": "Business-class notebook with great keyboard",
+  "image": "/uploads/1768283223110-LenovoThinkPadX1.jpg",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:47:03.118Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c30e"
+  },
+  "name": "Fujifilm X-T30",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fe"
+  },
+  "price": 899,
+  "stock": 20,
+  "rating": 4.5,
+  "topSelling": true,
+  "offer": "Lens cashback",
+  "description": "Compact mirrorless with great colors",
+  "image": "/uploads/1768283231673-FujifilmX-T30.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:47:11.680Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c30f"
+  },
+  "name": "Canon EOS R8",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fe"
+  },
+  "price": 1499,
+  "stock": 12,
+  "rating": 4.6,
+  "topSelling": true,
+  "offer": "Memory card included",
+  "description": "Full-frame mirrorless for creators",
+  "image": "/uploads/1768283239825-CanonEOSR8.jpg",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:47:19.835Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c310"
+  },
+  "name": "Sony A7 IV",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fe"
+  },
+  "price": 2199,
+  "stock": 9,
+  "rating": 4.8,
+  "topSelling": true,
+  "offer": "",
+  "description": "Versatile full-frame hybrid camera",
+  "image": "/uploads/1768283255168-SonyA7IV.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:47:35.195Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c311"
+  },
+  "name": "Nikon Z50",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fe"
+  },
+  "price": 1099,
+  "stock": 16,
+  "rating": 4.3,
+  "topSelling": false,
+  "offer": "Shoulder bag",
+  "description": "APS-C mirrorless with great handling",
+  "image": "/uploads/1768283266498-NikonZ50.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:47:46.507Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c312"
+  },
+  "name": "Polaroid Now+",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fd"
+  },
+  "price": 199,
+  "stock": 30,
+  "rating": 4,
+  "topSelling": false,
+  "offer": "Film pack included",
+  "description": "Instant analog camera with app control",
+  "image": "/uploads/1768283276127-PolaroidNow.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:47:56.137Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c313"
+  },
+  "name": "Kodak Ektar H35",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fd"
+  },
+  "price": 79,
+  "stock": 40,
+  "rating": 3.9,
+  "topSelling": false,
+  "offer": "",
+  "description": "Half-frame film camera for long rolls",
+  "image": "/uploads/1768283286192-KodakEktarH35.jpg",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:48:06.200Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c314"
+  },
+  "name": "LG OLED C4 55\"",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2ff"
+  },
+  "price": 1699,
+  "stock": 14,
+  "rating": 4.9,
+  "topSelling": true,
+  "offer": "Free wall mount",
+  "description": "OLED TV with perfect blacks",
+  "image": "/uploads/1768283295819-LGOLEDC4.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:48:15.827Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c315"
+  },
+  "name": "Samsung QLED Q90 65\"",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2ff"
+  },
+  "price": 1899,
+  "stock": 10,
+  "rating": 4.7,
+  "topSelling": true,
+  "offer": "Soundbar bundle",
+  "description": "Bright QLED with great HDR",
+  "image": "/uploads/1768283305511-SamsungQLEDQ90.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:48:25.518Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c316"
+  },
+  "name": "Sony Bravia XR 75\"",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2ff"
+  },
+  "price": 2299,
+  "stock": 8,
+  "rating": 4.8,
+  "topSelling": true,
+  "offer": "Install free",
+  "description": "Premium TV with XR processor",
+  "image": "/uploads/1768283313383-SonyBraviaXR75.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:48:33.393Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c317"
+  },
+  "name": "TCL 55\" 4K",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2ff"
+  },
+  "price": 499,
+  "stock": 35,
+  "rating": 4.2,
+  "topSelling": false,
+  "offer": "5% off",
+  "description": "Value 4K TV with HDR10",
+  "image": "/uploads/1768283471851-TCL55.jpg",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:51:11.859Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c318"
+  },
+  "name": "Hisense U8K 65\"",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2ff"
+  },
+  "price": 999,
+  "stock": 18,
+  "rating": 4.4,
+  "topSelling": false,
+  "offer": "Game ready",
+  "description": "Mini-LED TV with strong brightness",
+  "image": "/uploads/1768283337710-HisenseU8K65.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:48:57.718Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c319"
+  },
+  "name": "Panasonic LUMIX S5II",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fe"
+  },
+  "price": 1999,
+  "stock": 11,
+  "rating": 4.7,
+  "topSelling": false,
+  "offer": "Dual battery",
+  "description": "Hybrid camera with great video AF",
+  "image": "/uploads/1768283353442-PanasonicLUMIX.webp",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:49:13.449Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c31a"
+  },
+  "name": "Google Pixel Tablet",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fc"
+  },
+  "price": 599,
+  "stock": 24,
+  "rating": 4.1,
+  "topSelling": false,
+  "offer": "Dock included",
+  "description": "Tablet with dock for smart display",
+  "image": "/uploads/1768283362909-GooglePixelTablet.jpg",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:49:22.915Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c31b"
+  },
+  "name": "ASUS ROG Zephyrus G14",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fc"
+  },
+  "price": 1499,
+  "stock": 13,
+  "rating": 4.6,
+  "topSelling": true,
+  "offer": "Game bundle",
+  "description": "Portable gaming laptop with RTX",
+  "image": "/uploads/1768283498503-ZephyrusG14.jpg",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:51:38.511Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c31c"
+  },
+  "name": "Fairphone 5",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fa"
+  },
+  "price": 799,
+  "stock": 19,
+  "rating": 4,
+  "topSelling": false,
+  "offer": "Sustainable choice",
+  "description": "Repairable Android phone",
+  "image": "/uploads/1768283390322-Fairphone5.jpg",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:49:50.336Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c31d"
+  },
+  "name": "iPad Pro 12.9",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fc"
+  },
+  "price": 1299,
+  "stock": 21,
+  "rating": 4.7,
+  "topSelling": true,
+  "offer": "Apple Pencil deal",
+  "description": "Large tablet with M-series power",
+  "image": "/uploads/1768283399847-iPadPro.jpg",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:49:59.862Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "693ad8fa1a2fafd217f6c31e"
+  },
+  "name": "Mac mini M3",
+  "category": {
+    "$oid": "693ad8fa1a2fafd217f6c2fb"
+  },
+  "price": 699,
+  "stock": 25,
+  "rating": 4.5,
+  "topSelling": false,
+  "offer": "Compact setup",
+  "description": "Small desktop with fast performance",
+  "image": "/uploads/1768283410215-MiniPC.jpg",
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-12-11T14:45:14.912Z"
+  },
+  "updatedAt": {
+    "$date": "2026-01-13T05:50:10.223Z"
+  }
+}]

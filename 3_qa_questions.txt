@@ -1,0 +1,161 @@
+POSSIBLE QUESTIONS AND ANSWERS
+
+Format: Question + Short answer + Detailed answer.
+
+ARCHITECTURE & STRUCTURE
+
+1) What is the overall architecture of the project?
+Short: React frontend + Express REST API + MongoDB.
+Detailed: The frontend is a React SPA that talks to the backend via HTTP. The backend exposes REST endpoints, validates input, and uses Mongoose to store data in MongoDB. JWT is used for auth.
+
+2) Why are frontend and backend in separate folders?
+Short: Separation of concerns and independent builds.
+Detailed: Each side has its own dependencies and scripts. This keeps structure clean and makes it easy to deploy or change one side without touching the other.
+
+BACKEND
+
+3) How do you ensure cart totals are correct?
+Short: The server calculates totals using product prices.
+Detailed: cartController populates items.product and sums price * quantity. The client does not send totals.
+
+4) How do you handle image uploads?
+Short: Multer stores files and saves the path.
+Detailed: Products use multipart/form-data; Multer writes to backend/uploads and the product stores `/uploads/<file>` which frontend converts to full URL.
+
+5) How are product filters implemented?
+Short: Query params mapped to Mongo filters.
+Detailed: listProducts supports search by name, category id or name, topSelling boolean, and offer text or boolean.
+
+6) What happens if a JWT token is missing or invalid?
+Short: The request returns 401.
+Detailed: protect middleware checks Authorization header, verifies token, and returns Not authorized on failure.
+
+7) How is validation handled on backend?
+Short: Controllers validate required fields and return 400.
+Detailed: For example, products require name, price, category; auth requires name/email/password; category requires name.
+
+8) What happens if a user tries to access protected endpoints without login?
+Short: 401 or 403.
+Detailed: protect returns 401 if token missing/invalid; requireAdmin returns 403 for non-admin role.
+
+9) What middleware is configured in server.js?
+Short: CORS, JSON parsing, URL encoding, static uploads, routes.
+Detailed: Express is configured with cors, express.json, express.urlencoded, and serves /uploads as static files. Then it mounts feature routes.
+
+10) How is the database connection handled?
+Short: connect/database.js uses Mongoose with MONGO_URI.
+Detailed: server.js calls connectDB, which uses mongoose.connect. The app expects a working MongoDB URI in .env.
+
+11) What are the core data models?
+Short: User, Product, Category, Cart.
+Detailed: User stores identity, role, and isBlocked. Product stores catalog data and category ref. Category stores name. Cart stores user ref and item list with product refs and quantities.
+
+12) How is image upload handled?
+Short: Multer in product routes saves files to /uploads.
+Detailed: Admin creates/updates a product using multipart/form-data. Multer stores the file in backend/uploads and the product stores `/uploads/<file>` as image path.
+
+13) How are product filters implemented on backend?
+Short: Query params build a Mongo filter.
+Detailed: listProducts reads `search`, `category`, `topSelling`, and `offer` and builds a query. Category can be id or name.
+
+14) How is JWT created and what does it store?
+Short: Signed with user id only.
+Detailed: authController signs a token with `{ id }` and a 5-day expiry. Middleware uses the id to load the user.
+
+15) How does the frontend attach JWT to requests?
+Short: Axios interceptor adds Authorization header.
+Detailed: api.js reads the token from localStorage and sets `Authorization: Bearer <token>` for every request.
+
+16) How is validation handled without a validation library?
+Short: Controllers validate required fields.
+Detailed: Each controller checks for required data and responds with 400 when missing or invalid.
+
+FRONTEND
+
+17) What is your error handling strategy on frontend?
+Short: Show toast notices and keep UI stable.
+Detailed: Each page catches axios errors and calls onNotice to show a message under the sticky header.
+
+18) How do you handle search and filtering in the UI?
+Short: Filters update URL query params.
+Detailed: Products page stores filter state and syncs it with useSearchParams, then fetches with params.
+
+19) What is stored in LocalStorage and why?
+Short: Token and user.
+Detailed: Token is needed for protected API calls; user is used to show role-based UI and greet the user.
+
+20) How do you prevent unauthorized access to the admin page in UI?
+Short: UI blocks non-admin users, backend enforces it.
+Detailed: Admin page checks user role and shows a message; backend still rejects non-admin requests.
+
+21) How is responsiveness handled?
+Short: CSS media queries for grid layout.
+Detailed: styles.css switches grids to single column at smaller widths and adjusts header layout.
+
+22) Which features from the requirement are implemented?
+Short: All required pages and CRUDs plus admin extras.
+Detailed: Home, listing with filters, product details, cart, checkout simulation, JWT auth, and admin dashboard for products, categories, and users. Also image upload, cart badge, floating notices, and user blocking.
+
+23) How is global state handled on the frontend?
+Short: App holds user, cartCount, notice.
+Detailed: App.jsx stores shared state and passes callbacks to pages for cart updates and notices, keeping pages simple.
+
+24) How does the UI handle API errors?
+Short: Floating notice and local messages.
+Detailed: Most pages call onNotice to show a toast under the sticky header. Checkout uses a local notice to avoid double messages.
+
+ADMIN & USERS
+
+25) How is admin access enforced on the backend?
+Short: protect + requireAdmin middleware.
+Detailed: protect validates JWT and loads the user to req.user. requireAdmin checks role === admin before allowing CRUD endpoints.
+
+26) How is role assignment decided at registration?
+Short: ADMIN_EMAIL or first user.
+Detailed: If the email matches ADMIN_EMAIL in .env or user count is zero, role is admin, else customer.
+
+27) How do you ensure only admins can create/update/delete products?
+Short: Admin routes are protected by middleware.
+Detailed: productRoutes uses protect and requireAdmin on POST/PUT/DELETE endpoints.
+
+28) Which endpoints are used by the admin users table?
+Short: `/api/admin/users`, `/api/admin/users/:id/role`, `/api/admin/users/:id/block`.
+Detailed: The admin page loads the list, then uses role and block endpoints to update each user. Delete uses `/api/admin/users/:id`.
+
+29) How do you block users from accessing the system?
+Short: isBlocked is checked in login and in protect middleware.
+Detailed: Login returns 403 for blocked users, and protect returns 403 on any protected route if isBlocked is true. The frontend clears auth on that response.
+
+30) Can an admin block themselves?
+Short: No.
+Detailed: The block endpoint checks target id against the current admin id and returns 400 if they match.
+
+OTHER
+
+31) How do you prevent duplicate categories?
+Short: Case-insensitive check before create/update.
+Detailed: categoryController queries by name with regex and blocks duplicates; update also checks other category ids.
+
+32) What happens if someone deletes a category that is used by products?
+Short: The backend blocks it.
+Detailed: deleteCategory checks if any product references the category. If yes, it returns 400 and refuses deletion.
+
+33) How do you keep the cart badge in sync across pages?
+Short: Global state in App and callbacks after cart actions.
+Detailed: App keeps cartCount; pages call onCartChange after add/remove/checkout. App can also refetch /api/cart.
+
+34) How do you handle file names and spaces for uploads?
+Short: File name is sanitized.
+Detailed: Multer storage replaces spaces and prefixes with timestamp to avoid conflicts.
+
+35) How do you handle category reference when filtering by name vs id?
+Short: Backend resolves both.
+Detailed: listProducts uses findCategory to resolve either ObjectId or name (case-insensitive).
+
+36) What is simulated vs fully implemented?
+Short: Checkout is simulated; no real payment or order storage.
+Detailed: The checkout endpoint returns a success response and clears the cart. There is no payment gateway or Order collection in MongoDB.
+
+37) How do you retrieve top-selling and offer products?
+Short: Same list endpoint with query params.
+Detailed: The frontend calls `/api/products` with `topSelling=true` or `offer=true` to filter sections.
